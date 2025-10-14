@@ -1,0 +1,11 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: ARH Lab Workload - After Optimization
+
+Resources:
+  LaunchConfig:
+    Type: 'AWS::AutoScaling::LaunchConfiguration'
+    Properties:
+      ImageId: ami-0c55b159cbfafe1f0
+      InstanceType: 't3.medium'  # Optimized: 50% cost reduction
+      SecurityGroups:
+        - sg-12345678

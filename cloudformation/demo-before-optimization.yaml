@@ -1,0 +1,11 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: ARH Lab Workload - Before Optimization
+
+Resources:
+  LaunchConfig:
+    Type: 'AWS::AutoScaling::LaunchConfiguration'
+    Properties:
+      ImageId: ami-0c55b159cbfafe1f0
+      InstanceType: 't3.large'  # Current: Over-provisioned
+      SecurityGroups:
+        - sg-12345678
